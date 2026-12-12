@@ -1,0 +1,17 @@
+{
+  "name": "bernini-flow",
+  "owner": { "name": "Bernini IA" },
+  "metadata": { "description": "Base de uso do Google Flow para o Claude Code.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "bernini-flow",
+      "source": "./plugins/bernini-flow",
+      "description": "Base de uso do Google Flow (Nano Banana e Omni) pelo seu Chrome: sequência de etapas do pedido à entrega, robô de geração em lote, storyboard, controle de créditos e proteções. Serve para qualquer projeto.",
+      "version": "1.0.0",
+      "author": { "name": "Bernini IA" },
+      "license": "MIT",
+      "keywords": ["google-flow", "nano-banana", "omni", "ai-video", "ai-image"],
+      "category": "productivity"
+    }
+  ]
+}

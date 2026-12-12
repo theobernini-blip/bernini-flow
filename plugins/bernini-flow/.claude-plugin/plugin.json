@@ -1,0 +1,8 @@
+{
+  "name": "bernini-flow",
+  "version": "1.0.0",
+  "description": "Base de uso do Google Flow (Nano Banana e Omni) pelo seu Chrome: sequência de etapas do pedido à entrega, robô de geração em lote, storyboard, controle de créditos e proteções. Serve para qualquer projeto.",
+  "author": { "name": "Bernini IA" },
+  "license": "MIT",
+  "keywords": ["google-flow", "nano-banana", "omni", "ai-video", "ai-image"]
+}
